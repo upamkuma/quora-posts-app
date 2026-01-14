@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>All Posts</title>
+</head>
+<body>
+
+  <h1>Quora Posts</h1>
+
+  <% for (let post of posts) { %>
+    <div>
+      <h3>@ <%= post.username %></h3>
+      <p><%= post.content %></p>
+    </div>
+  <% } %>
+
+</body>
+</html>
